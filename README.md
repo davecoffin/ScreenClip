@@ -28,3 +28,7 @@ You need Xcode or its command line tools. `build.sh` compiles, signs and install
 ```
 
 To change the shortcut, edit the top of `main.swift`.
+
+## License
+
+[MIT](LICENSE)
